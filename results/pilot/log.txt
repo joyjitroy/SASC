@@ -1,0 +1,74 @@
+files OK | GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition | free disk GB: 52
+cases: 500 300 10 | model: Qwen/Qwen2.5-7B-Instruct a09a35458c70
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+Fetching 4 files:  25%|██▌       | 1/4 [00:10<00:30, 10.18s/it]Fetching 4 files:  50%|█████     | 2/4 [00:11<00:09,  4.74s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:12<00:03,  3.27s/it]Fetching 4 files: 100%|██████████| 4/4 [00:13<00:00,  2.46s/it]Fetching 4 files: 100%|██████████| 4/4 [00:13<00:00,  3.46s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<01:45,  3.20it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:06, 49.02it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:03, 98.81it/s]Loading weights:  18%|█▊        | 60/339 [00:00<00:02, 113.49it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:02, 121.00it/s]Loading weights:  27%|██▋       | 90/339 [00:00<00:01, 124.73it/s]Loading weights:  33%|███▎      | 112/339 [00:01<00:01, 143.91it/s]Loading weights:  38%|███▊      | 128/339 [00:01<00:01, 138.60it/s]Loading weights:  42%|████▏     | 143/339 [00:01<00:01, 138.16it/s]Loading weights:  47%|████▋     | 158/339 [00:01<00:01, 119.26it/s]Loading weights:  50%|█████     | 171/339 [00:01<00:01, 114.69it/s]Loading weights:  54%|█████▍    | 183/339 [00:01<00:01, 106.68it/s]Loading weights:  58%|█████▊    | 196/339 [00:01<00:01, 101.93it/s]Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 86.10it/s] Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 92.98it/s]Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 81.31it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:01, 86.83it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:01, 80.53it/s]Loading weights:  79%|███████▉  | 269/339 [00:02<00:00, 87.49it/s]Loading weights:  83%|████████▎ | 281/339 [00:02<00:00, 93.34it/s]Loading weights:  86%|████████▌ | 292/339 [00:02<00:00, 94.59it/s]Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 83.08it/s]Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 91.60it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 100.85it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:   5%|▍         | 1/21 [00:00<00:03,  6.22it/s]Fetching 21 files:  43%|████▎     | 9/21 [00:00<00:00, 40.17it/s]Fetching 21 files:  67%|██████▋   | 14/21 [00:00<00:00, 35.05it/s]Fetching 21 files:  90%|█████████ | 19/21 [00:00<00:00, 36.47it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 36.13it/s]
+
+[persius] 500 cases
+[persius] 32/500 (36s)
+[persius] 64/500 (77s)
+[persius] 96/500 (112s)
+[persius] 128/500 (148s)
+[persius] 160/500 (182s)
+[persius] 192/500 (217s)
+
+RESULT persius: n=192 guess=0.516 (217s)
+  raw:              fixed=16 broken=19 draft=0.635 after=0.620
+  calibrated:       fixed=17 broken=20 draft=0.688 after=0.672
+  unsure half only: fixed=14 broken=17 draft=0.615 after=0.583
+  most confident 25% of drafts: accuracy=0.771
+  AUC draft=0.740 after=0.726
+[persius] 224/500 (251s)
+[persius] 256/500 (286s)
+[persius] 288/500 (318s)
+[persius] 320/500 (352s)
+[persius] 352/500 (389s)
+
+RESULT persius: n=352 guess=0.531 (389s)
+  raw:              fixed=31 broken=40 draft=0.616 after=0.591
+  calibrated:       fixed=24 broken=41 draft=0.696 after=0.648
+  unsure half only: fixed=19 broken=34 draft=0.642 after=0.557
+  most confident 25% of drafts: accuracy=0.784
+  AUC draft=0.738 after=0.715
+[persius] 384/500 (424s)
+[persius] 416/500 (460s)
+[persius] 448/500 (494s)
+[persius] 480/500 (532s)
+[persius] 500/500 (554s)
+
+RESULT persius: n=500 guess=0.532 (555s)
+  raw:              fixed=47 broken=52 draft=0.608 after=0.598
+  calibrated:       fixed=38 broken=54 draft=0.684 after=0.652
+  unsure half only: fixed=26 broken=46 draft=0.628 after=0.548
+  most confident 25% of drafts: accuracy=0.792
+  AUC draft=0.723 after=0.710
+[persius] saved=500 failed=0
+
+[housing] 300 cases
+[housing] 32/300 (13s)
+[housing] 64/300 (29s)
+[housing] 96/300 (48s)
+[housing] 128/300 (71s)
+[housing] 160/300 (97s)
+[housing] 192/300 (133s)
+[housing] 224/300 (192s)
+[housing] 256/300 (270s)
+[housing] 288/300 (379s)
+[housing] 300/300 (440s)
+
+RESULT housing: n=300 guess=0.683 (440s)
+  raw:              fixed=20 broken=15 draft=0.790 after=0.807
+  calibrated:       fixed=16 broken=14 draft=0.800 after=0.807
+  unsure half only: fixed=16 broken=11 draft=0.727 after=0.760
+  most confident 25% of drafts: accuracy=0.893
+  AUC draft=0.819 after=0.809
+[housing] saved=300 failed=0
+
+[snorkel] 10 cases
+[snorkel] 10/10 (10s)
+[snorkel] saved=10 failed=0
+
+PILOT FINISHED

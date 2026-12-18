@@ -1,0 +1,6 @@
+{
+ "python": "3.12.3",
+ "torch": "2.8.0+cu129",
+ "transformers": "5.27.1",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+}

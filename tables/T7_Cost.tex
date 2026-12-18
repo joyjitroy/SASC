@@ -1,0 +1,26 @@
+\begin{table}[!t]
+\centering
+\caption{Critique Cost}
+\label{tab:cost}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{H}[1]{>{\columncolor{gray!15}\raggedright\arraybackslash}p{#1}}
+\newcolumntype{G}[1]{>{\columncolor{gray!15}\centering\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\begin{tabular}{H{68pt}C{30pt}G{32pt}C{32pt}G{33pt}C{33pt}}
+\hline
+ & \textbf{Critic} & \multicolumn{2}{c}{\textbf{Health Appeals}} & \multicolumn{2}{c}{\textbf{Housing Law}} \\
+\textbf{Policy} & \textbf{Calls} & \textbf{Tokens} & \textbf{Time (s)} & \textbf{Tokens} & \textbf{Time (s)} \\
+\hline
+Act-or-Defer & 0 & 0 & 33 & 0 & 54 \\
+Always-Critique & 100 & 1,365 & 219 & 2,304 & 351 \\
+Uncertainty-Gated & 30 & 427 & 89 & 850 & 143 \\
+Benefit-Gated & 30 & 438 & 89 & 858 & 143 \\
+SASC & 30 & 425 & 89 & 765 & 143 \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{252pt}{\scriptsize Calls: critic calls per 100 cases. Tokens: critic input and output tokens, averaged over all cases. Time: GPU seconds per 100 cases for drafting, critique, and revision scoring, estimated from the average time of each stage. Routing runs on a CPU and is excluded.}
+\end{table}

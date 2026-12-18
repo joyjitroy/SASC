@@ -1,0 +1,29 @@
+\begin{table}[!t]
+\centering
+\caption{Configuration}
+\label{tab:config}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{H}[1]{>{\columncolor{gray!15}\raggedright\arraybackslash}p{#1}}
+\newcolumntype{G}[1]{>{\columncolor{gray!15}\centering\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\begin{tabular}{H{100pt}C{70pt}G{70pt}}
+\hline
+\textbf{Setting} & \textbf{Health Appeals} & \textbf{Housing Law} \\
+\hline
+Drafting Model, Reviser & Qwen2.5-7B & Qwen2.5-7B \\
+Critic & Qwen2.5-32B & Qwen2.5-32B \\
+Batch Size $n$ & 50 & 50 \\
+Critique Limit $\kappa$ & 0.30 & 0.30 \\
+Referral Limit $\rho$ & 0.20 & 0.20 \\
+Critique Cost $\mu$ & 0.01 & 0.01 \\
+Referral Cost $\lambda$ & 0.353 & 0.242 \\
+Draft Threshold $\tau$ & 2.050 & 0.764 \\
+Revision Threshold & 1.468 & 2.005 \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{252pt}{\scriptsize Thresholds are log-odds. Both models are the Instruct versions. Last three rows are fitted on training cases.}
+\end{table}

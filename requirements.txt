@@ -1,0 +1,12 @@
+# CPU analysis (reproduces every table and figure)
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+# GPU model runs only
+torch==2.8.0
+transformers==5.27.1
+accelerate
+pyarrow
+safetensors
+huggingface_hub

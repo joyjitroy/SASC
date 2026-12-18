@@ -1,0 +1,42 @@
+{
+ "housing:draft": {
+  "seconds": 211.9,
+  "cases": 750
+ },
+ "housing:shown": {
+  "seconds": 191.6,
+  "cases": 750
+ },
+ "persius:draft": {
+  "seconds": 326.5,
+  "cases": 1500
+ },
+ "persius:shown": {
+  "seconds": 167.5,
+  "cases": 1500
+ },
+ "housing:critique": {
+  "seconds": 1970.8,
+  "cases": 750
+ },
+ "persius:critique": {
+  "seconds": 2267.4,
+  "cases": 1500
+ },
+ "housing:alone": {
+  "seconds": 581.4,
+  "cases": 500
+ },
+ "persius:alone": {
+  "seconds": 413.0,
+  "cases": 500
+ },
+ "housing:revision": {
+  "seconds": 256.0,
+  "cases": 750
+ },
+ "persius:revision": {
+  "seconds": 517.4,
+  "cases": 1500
+ }
+}

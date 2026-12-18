@@ -1,0 +1,42 @@
+{
+ "uwno:draft": {
+  "seconds": 8.3,
+  "cases": 65
+ },
+ "uwno:shown": {
+  "seconds": 8.1,
+  "cases": 65
+ },
+ "uwyes:draft": {
+  "seconds": 6.6,
+  "cases": 65
+ },
+ "uwyes:shown": {
+  "seconds": 7.4,
+  "cases": 65
+ },
+ "uwno:critique": {
+  "seconds": 102.1,
+  "cases": 65
+ },
+ "uwyes:critique": {
+  "seconds": 100.3,
+  "cases": 65
+ },
+ "uwno:alone": {
+  "seconds": 26.1,
+  "cases": 65
+ },
+ "uwyes:alone": {
+  "seconds": 27.2,
+  "cases": 65
+ },
+ "uwno:revision": {
+  "seconds": 10.7,
+  "cases": 65
+ },
+ "uwyes:revision": {
+  "seconds": 10.6,
+  "cases": 65
+ }
+}

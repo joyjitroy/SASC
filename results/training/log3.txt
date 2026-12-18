@@ -1,0 +1,82 @@
+files OK | GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition | free disk GB: 37
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<01:12,  4.66it/s]Loading weights:   5%|▌         | 18/339 [00:00<00:04, 67.59it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:02, 117.51it/s]Loading weights:  18%|█▊        | 60/339 [00:00<00:02, 138.25it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:01, 145.49it/s]Loading weights:  29%|██▉       | 100/339 [00:00<00:01, 158.27it/s]Loading weights:  35%|███▍      | 117/339 [00:00<00:01, 147.87it/s]Loading weights:  39%|███▉      | 133/339 [00:01<00:01, 137.74it/s]Loading weights:  44%|████▎     | 148/339 [00:01<00:01, 131.63it/s]Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 125.86it/s]Loading weights:  52%|█████▏    | 175/339 [00:01<00:01, 123.77it/s]Loading weights:  57%|█████▋    | 192/339 [00:01<00:01, 134.85it/s]Loading weights:  61%|██████▏   | 208/339 [00:01<00:01, 114.00it/s]Loading weights:  65%|██████▌   | 221/339 [00:01<00:01, 113.67it/s]Loading weights:  69%|██████▉   | 234/339 [00:01<00:00, 117.52it/s]Loading weights:  74%|███████▍  | 252/339 [00:02<00:00, 124.67it/s]Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 127.17it/s]Loading weights:  83%|████████▎ | 280/339 [00:02<00:00, 118.19it/s]Loading weights:  86%|████████▋ | 293/339 [00:02<00:00, 97.48it/s] Loading weights:  90%|████████▉ | 305/339 [00:02<00:00, 100.56it/s]Loading weights:  94%|█████████▍| 318/339 [00:02<00:00, 103.85it/s]Loading weights:  97%|█████████▋| 330/339 [00:02<00:00, 106.48it/s]Loading weights: 100%|██████████| 339/339 [00:02<00:00, 120.33it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1668.25it/s]
+small model repetition penalty was 1.05 -> 1.0
+self-check: written answer matches scored answer in 96/96
+
+RESULT housing | small critic, mistake fixed: n=300 (426s)
+  small draft -> small critic        all 0.789->0.802 fixed=14 broken=10 | unsure 0.697->0.743 fixed=14 broken=7 | AUC 0.821->0.792
+
+RESULT persius | small critic, mistake fixed: n=250 (221s)
+  small draft -> small critic        all 0.716->0.668 fixed=20 broken=32 | unsure 0.638->0.610 fixed=17 broken=21 | AUC 0.773->0.716
+big model: Qwen/Qwen2.5-32B-Instruct @ 5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+WARNING:huggingface_hub.utils._http:Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+loading big model: 1/17 (11s)
+loading big model: 2/17 (12s)
+loading big model: 3/17 (17s)
+loading big model: 4/17 (19s)
+loading big model: 5/17 (22s)
+loading big model: 6/17 (25s)
+loading big model: 7/17 (35s)
+loading big model: 8/17 (37s)
+loading big model: 9/17 (46s)
+loading big model: 10/17 (48s)
+loading big model: 11/17 (58s)
+loading big model: 12/17 (65s)
+loading big model: 13/17 (85s)
+loading big model: 14/17 (93s)
+loading big model: 15/17 (112s)
+loading big model: 16/17 (113s)
+loading big model: 17/17 (119s)
+
+[housing] big model on 300 cases
+[housing] 32/300 (42s)
+[housing] 64/300 (91s)
+[housing] 96/300 (152s)
+[housing] 128/300 (231s)
+[housing] 160/300 (317s)
+[housing] 176/300 (376s)
+[housing] 192/300 (444s)
+[housing] 208/300 (515s)
+[housing] 224/300 (614s)
+[housing] 240/300 (714s)
+[housing] 256/300 (871s)
+[housing] 264/300 (943s)
+[housing] 272/300 (1014s)
+[housing] 280/300 (1096s)
+[housing] 288/300 (1197s)
+[housing] 296/300 (1305s)
+[housing] 300/300 (1379s)
+
+RESULT housing | big model: n=300 failed=0
+  small draft -> big critic decides  all 0.789->0.858 fixed=26 broken=6 | unsure 0.697->0.823 fixed=24 broken=5 | AUC 0.821->0.852
+  small draft -> big model alone     all 0.789->0.853 fixed=34 broken=15 | unsure 0.697->0.803 fixed=30 broken=14 | AUC 0.821->0.902
+
+[persius] big model on 250 cases
+[persius] 32/250 (54s)
+[persius] 64/250 (116s)
+[persius] 96/250 (177s)
+[persius] 128/250 (252s)
+[persius] 160/250 (340s)
+[persius] 192/250 (442s)
+[persius] 224/250 (598s)
+[persius] 240/250 (663s)
+[persius] 250/250 (715s)
+
+RESULT persius | big model: n=250 failed=0
+  small draft -> big critic decides  all 0.716->0.642 fixed=26 broken=44 | unsure 0.638->0.582 fixed=22 broken=29 | AUC 0.773->0.719
+  small draft -> big model alone     all 0.716->0.713 fixed=29 broken=30 | unsure 0.638->0.613 fixed=20 broken=23 | AUC 0.773->0.785
+
+now the small model revises, using the big model's critiques
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<01:55,  2.94it/s]Loading weights:   1%|          | 2/339 [00:00<01:21,  4.16it/s]Loading weights:   7%|▋         | 24/339 [00:00<00:05, 59.56it/s]Loading weights:  12%|█▏        | 42/339 [00:00<00:03, 89.72it/s]Loading weights:  19%|█▉        | 64/339 [00:00<00:02, 119.83it/s]Loading weights:  26%|██▌       | 88/339 [00:00<00:01, 144.06it/s]Loading weights:  31%|███       | 105/339 [00:01<00:01, 150.11it/s]Loading weights:  36%|███▌      | 122/339 [00:01<00:01, 154.40it/s]Loading weights:  41%|████      | 139/339 [00:01<00:01, 149.36it/s]Loading weights:  47%|████▋     | 160/339 [00:01<00:01, 138.03it/s]Loading weights:  54%|█████▍    | 184/339 [00:01<00:01, 153.53it/s]Loading weights:  61%|██████▏   | 208/339 [00:01<00:00, 147.44it/s]Loading weights:  66%|██████▌   | 224/339 [00:01<00:00, 150.18it/s]Loading weights:  72%|███████▏  | 244/339 [00:01<00:00, 153.37it/s]Loading weights:  79%|███████▉  | 268/339 [00:02<00:00, 148.43it/s]Loading weights:  84%|████████▍ | 284/339 [00:02<00:00, 147.08it/s]Loading weights:  88%|████████▊ | 300/339 [00:02<00:00, 148.57it/s]Loading weights:  93%|█████████▎| 316/339 [00:02<00:00, 124.39it/s]Loading weights:  97%|█████████▋| 330/339 [00:02<00:00, 125.10it/s]Loading weights: 100%|██████████| 339/339 [00:02<00:00, 126.89it/s]
+small model repetition penalty was 1.05 -> 1.0
+
+RESULT housing | small model revises: n=300 (177s)
+  small draft -> small after big critic all 0.789->0.848 fixed=25 broken=7 | unsure 0.697->0.809 fixed=22 broken=5 | AUC 0.821->0.825
+
+RESULT persius | small model revises: n=250 (84s)
+  small draft -> small after big critic all 0.716->0.708 fixed=23 broken=25 | unsure 0.638->0.638 fixed=21 broken=21 | AUC 0.773->0.761

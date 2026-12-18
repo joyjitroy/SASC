@@ -1,0 +1,17 @@
+{
+ "critic": "big",
+ "thresholds": {
+  "persius": 2.050146317505128,
+  "housing": 0.7635178517892022
+ },
+ "small": [
+  "Qwen/Qwen2.5-7B-Instruct",
+  "a09a35458c702b33eeacc393d103063234e8bc28"
+ ],
+ "big": [
+  "Qwen/Qwen2.5-32B-Instruct",
+  "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd"
+ ],
+ "code": "4bb1b433f97b19f7",
+ "n": 80
+}

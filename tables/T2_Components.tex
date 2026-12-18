@@ -1,0 +1,27 @@
+\begin{table}[!t]
+\centering
+\caption{SASC Components}
+\label{tab:components}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{H}[1]{>{\columncolor{gray!15}\raggedright\arraybackslash}p{#1}}
+\newcolumntype{G}[1]{>{\columncolor{gray!15}\centering\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\begin{tabular}{H{68pt}C{136pt}G{36pt}}
+\hline
+\textbf{Component} & \textbf{Role} & \textbf{Setting} \\
+\hline
+Evidence Source & Supplies past cases or rules & DS \\
+Drafting Model & Recommends a decision & SH \\
+Risk Estimator & Predicts error, gain, and harm & DS \\
+Router & Selects \textsc{Act}, \textsc{Critique}, or \textsc{Defer} & SH$^{\dagger}$ \\
+Critic & Challenges the draft once & SH \\
+Reviser & Reconsiders the draft after critique & SH \\
+Human Reviewer & Makes the binding decision & -- \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{252pt}{\scriptsize SH: shared across domains. DS: domain-specific. --: not applicable. $^{\dagger}$The rule and limits are shared, while $\lambda$ is set per domain.}
+\end{table}

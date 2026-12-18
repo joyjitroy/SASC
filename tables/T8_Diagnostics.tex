@@ -1,0 +1,27 @@
+\begin{table}[!t]
+\centering
+\caption{Ablation Study}
+\label{tab:diagnostics}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{H}[1]{>{\columncolor{gray!15}\raggedright\arraybackslash}p{#1}}
+\newcolumntype{G}[1]{>{\columncolor{gray!15}\centering\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\begin{tabular}{H{90pt}C{75pt}G{75pt}}
+\hline
+\textbf{Change to SASC} & \textbf{Health Appeals} & \textbf{Housing Law} \\
+\hline
+Random Selection$^{\dagger}$ & \textbf{+1.5} [0.6, 2.3] & \textbf{+2.0} [0.7, 3.3] \\
+Ranking Only$^{\ddagger}$ & $-$0.2 [$-$0.4, 0.0] & \textbf{+2.7} [1.0, 4.6] \\
+No Gain Term & \textbf{+1.7} [0.3, 3.0] & \textbf{+4.2} [1.3, 7.2] \\
+No Harm Term & $-$0.7 [$-$1.9, 0.6] & 0.0 [$-$0.8, 0.9] \\
+No Withholding Value & \textbf{+1.4} [0.3, 2.6] & +0.5 [$-$0.4, 1.5] \\
+Half Referral Cost & \textbf{+1.7} [0.4, 3.0] & \textbf{+4.0} [1.1, 7.1] \\
+1.5$\times$ Referral Cost & 0.0 [$-$0.1, 0.1] & \textbf{+2.3} [0.6, 4.4] \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{252pt}{\scriptsize Change in error (points) relative to SASC, with 95\% confidence interval. Positive values are worse. Bold: interval excludes zero. $^{\dagger}$Same number of critiques, with the range over 1,000 random draws. $^{\ddagger}$Critique updates the referral ranking, but the original draft is sent.}
+\end{table}

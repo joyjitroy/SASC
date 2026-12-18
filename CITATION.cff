@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Selective Adversarial Self-Critique (SASC): Act, Critique, or Defer Decisions for Enterprise AI Agents"
+authors:
+  - family-names: Roy
+    given-names: Joyjit
+year: 2026
+license: MIT

@@ -1,0 +1,26 @@
+\begin{table}[!t]
+\centering
+\caption{Decision Quality}
+\label{tab:quality}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{H}[1]{>{\columncolor{gray!15}\raggedright\arraybackslash}p{#1}}
+\newcolumntype{G}[1]{>{\columncolor{gray!15}\centering\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\begin{tabular}{H{68pt}C{30pt}G{69pt}C{69pt}}
+\hline
+\textbf{Policy} & \textbf{CR (\%)} & \textbf{Health Appeals} & \textbf{Housing Law} \\
+\hline
+Never-Critique$^{\dagger}$ & 0 & 32.1 [29.8, 34.5] & 19.9 [14.3, 25.5] \\
+Always-Critique & 100 & 30.1 [27.5, 32.8] & \textbf{9.5} [6.5, 13.0] \\
+Uncertainty-Gated & 30 & 30.6 [28.0, 33.2] & 14.0 [9.7, 18.8] \\
+Benefit-Gated & 30 & 29.8 [27.2, 32.5] & 13.2 [8.9, 17.9] \\
+Act-or-Defer & 0 & 30.3 [27.8, 33.0] & 15.5 [10.0, 21.6] \\
+SASC & 30 & \textbf{28.7} [26.1, 31.3] & 11.3 [7.4, 15.5] \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{252pt}{\scriptsize Error rate (\%) among sent recommendations with 95\% confidence interval. Lowest error in bold. CR: share of cases critiqued. $^{\dagger}$Sends every case. All other policies refer 20\% of cases.}
+\end{table}

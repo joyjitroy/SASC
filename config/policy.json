@@ -1,0 +1,25 @@
+{
+ "limits": {
+  "rho": 0.2,
+  "kappa": 0.3,
+  "mu": 0.01,
+  "batch": 50
+ },
+ "non_inferiority_margin": 0.02,
+ "policy": {
+  "persius": {
+   "draft_cut": 2.050146317505128,
+   "revision_cut": 1.4681432529539766,
+   "lam": 0.35329457239927275
+  },
+  "housing": {
+   "draft_cut": 0.7635178517892022,
+   "revision_cut": 2.005320394051388,
+   "lam": 0.24158045084877428
+  }
+ },
+ "models": {
+  "drafter": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+  "critic": "Qwen/Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd"
+ }
+}

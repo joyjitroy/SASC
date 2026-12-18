@@ -1,0 +1,27 @@
+\begin{table}[!t]
+\centering
+\caption{Datasets}
+\label{tab:datasets}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{H}[1]{>{\columncolor{gray!15}\raggedright\arraybackslash}p{#1}}
+\newcolumntype{G}[1]{>{\columncolor{gray!15}\centering\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\begin{tabular}{H{54pt}C{66pt}G{62pt}C{54pt}}
+\hline
+\textbf{Property} & \textbf{Health Appeals} & \textbf{Housing Law} & \textbf{Underwriting} \\
+\hline
+Source & HICRIC & DeonticBench & Snorkel \\
+Decision & Uphold / Overturn & Yes / No & Yes / No \\
+Evidence & Past appeals & State statutes & Guidelines \\
+Training Cases & 250 & 300 & 52$^{\ddagger}$ \\
+Test Cases & 1,500 & 750 & 65 \\
+Test Groups$^{\dagger}$ & 1,494 & 64 & 65 \\
+Majority Class & 54.9\% & 70.1\% & 75.4\% \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{252pt}{\scriptsize $^{\dagger}$Groups of related cases, formed by shared opening text for appeals, by question for housing and by company for underwriting. $^{\ddagger}$Per fold. The 65 companies are split into five folds, and each fold is tested with models fitted on the other four.}
+\end{table}
